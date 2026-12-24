@@ -1,0 +1,185 @@
+{
+  "availability_counts": {
+    "": 16,
+    "available": 34,
+    "limited availability": 8,
+    "unavailable": 10,
+    "unavailable, 21 days": 1,
+    "unavailable, 45 days": 2
+  },
+  "capture_record_count": 1608,
+  "classification": "complete_snapshot_matching_rule_not_complete_event_history",
+  "cohort_first_observed_utc": "2026-12-24T11:39:40.593144+00:00",
+  "date_field_coverage": {
+    "change_date": {
+      "max": "2026-12-18",
+      "min": "2023-04-28",
+      "valid_count": 65
+    },
+    "initial_posting_date": {
+      "max": "2026-12-22",
+      "min": "2012-01-01",
+      "valid_count": 1608
+    },
+    "update_date": {
+      "max": "2026-12-22",
+      "min": "2023-04-28",
+      "valid_count": 1608
+    }
+  },
+  "errors": [],
+  "finished_utc": "2026-12-24T11:39:57.483788+00:00",
+  "manifest_entry": {
+    "export_date": "2026-12-24",
+    "partitions": [
+      {
+        "display_name": "/drug/shortages data",
+        "file": "https://download.open.fda.gov/drug/shortages/drug-shortages-0001-of-0001.json.zip",
+        "records": 1608,
+        "size_mb": "0.43"
+      }
+    ],
+    "total_records": 1608
+  },
+  "manifest_export_lags_window_end": false,
+  "matched_family_count": 31,
+  "matched_presentation_id_count": 71,
+  "matched_source_row_count": 71,
+  "matched_unique_rows": 71,
+  "protocol": "FDA-DS-v1",
+  "requests": [
+    {
+      "bytes": 603052,
+      "final_url": "https://api.fda.gov/download.json",
+      "headers": {
+        "access-control-allow-credentials": "true",
+        "access-control-allow-origin": "*",
+        "age": "533",
+        "cache-control": "public, max-age=600",
+        "connection": "close",
+        "content-length": "603052",
+        "content-security-policy": "default-src 'none'",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Thu, 24 Dec 2026 11:39:19 GMT",
+        "etag": "W/\"933ac-zVN/Kggxk8hIQyC4JAwFElaLIis\"",
+        "server": "envoy",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "vary": "Accept-Encoding,Accept-Encoding,Accept-Encoding",
+        "via": "http/1.1 api-umbrella (ApacheTrafficServer [cRs f ])",
+        "x-api-umbrella-request-id": "d2kvcjarniu9r27p0v9g",
+        "x-cache": "HIT",
+        "x-content-type-options": "nosniff",
+        "x-envoy-upstream-service-time": "1480",
+        "x-frame-options": "deny",
+        "x-vcap-request-id": "2a437546-719d-46e4-62c0-b3a616d69df2",
+        "x-xss-protection": "1; mode=block"
+      },
+      "http_status": 200,
+      "local_file": "manifest-before.json",
+      "read_completed_utc": "2026-12-24T11:39:21.359369+00:00",
+      "request_start_utc": "2026-12-24T11:39:04.399810+00:00",
+      "requested_url": "https://api.fda.gov/download.json",
+      "sha256": "f05d04fe4c4a9ae8ee0667b55639a99b92db45eb7fc56ed753b3bdca854953d8"
+    },
+    {
+      "bytes": 451097,
+      "final_url": "https://download.open.fda.gov/drug/shortages/drug-shortages-0001-of-0001.json.zip",
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "17952",
+        "connection": "close",
+        "content-length": "451097",
+        "content-security-policy": "frame-ancestors 'self'",
+        "content-type": "application/zip",
+        "date": "Thu, 24 Dec 2026 06:40:28 GMT",
+        "etag": "\"9c14249cce6371eb403f77c613e82496\"",
+        "last-modified": "Thu, 24 Dec 2026 06:13:27 GMT",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "envoy",
+        "strict-transport-security": "max-age=31536000; includeSubdomains",
+        "via": "1.1 cf7f8c2a02a4655a3c1f56c051163d0c.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "co6FUdMPOpgai4hDCR6xBw90vbNfe0s2U78SLqTBNRBVsKUXPwZvlg==",
+        "x-amz-cf-pop": "MRS53-P5",
+        "x-amz-server-side-encryption": "AES256",
+        "x-amz-version-id": "null",
+        "x-cache": "Hit from cloudfront",
+        "x-content-type-options": "nosniff",
+        "x-envoy-upstream-service-time": "421",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      },
+      "http_status": 200,
+      "local_file": "raw-01.json.zip",
+      "read_completed_utc": "2026-12-24T11:39:40.593144+00:00",
+      "request_start_utc": "2026-12-24T11:39:21.428060+00:00",
+      "requested_url": "https://download.open.fda.gov/drug/shortages/drug-shortages-0001-of-0001.json.zip",
+      "sha256": "655122955cfe73c13f619928256e42621a8e4a2793336edd266e73020312f6b9"
+    },
+    {
+      "bytes": 603052,
+      "final_url": "https://api.fda.gov/download.json",
+      "headers": {
+        "access-control-allow-credentials": "true",
+        "access-control-allow-origin": "*",
+        "age": "77",
+        "cache-control": "public, max-age=600",
+        "connection": "close",
+        "content-length": "603052",
+        "content-security-policy": "default-src 'none'",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Thu, 24 Dec 2026 11:39:57 GMT",
+        "etag": "W/\"933ac-zVN/Kggxk8hIQyC4JAwFElaLIis\"",
+        "server": "envoy",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "vary": "Accept-Encoding,Accept-Encoding,Accept-Encoding",
+        "via": "http/1.1 api-umbrella (ApacheTrafficServer [cRs f ])",
+        "x-api-umbrella-request-id": "d2kvcseephdphmdpfjvg",
+        "x-cache": "HIT",
+        "x-content-type-options": "nosniff",
+        "x-envoy-upstream-service-time": "271",
+        "x-frame-options": "deny",
+        "x-vcap-request-id": "edb1f407-8a49-41ad-7b5b-1ab8a6015b7e",
+        "x-xss-protection": "1; mode=block"
+      },
+      "http_status": 200,
+      "local_file": "manifest-after.json",
+      "read_completed_utc": "2026-12-24T11:39:57.343852+00:00",
+      "request_start_utc": "2026-12-24T11:39:40.763396+00:00",
+      "requested_url": "https://api.fda.gov/download.json",
+      "sha256": "f05d04fe4c4a9ae8ee0667b55639a99b92db45eb7fc56ed753b3bdca854953d8"
+    }
+  ],
+  "shards": [
+    {
+      "manifest_records": 1608,
+      "name": "raw-01.json.zip",
+      "record_first_observed_utc": "2026-12-24T11:39:40.593144+00:00",
+      "records": 1608,
+      "source_json_meta": {
+        "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+        "last_updated": "2026-12-24",
+        "license": "https://open.fda.gov/license/",
+        "results": {
+          "limit": 1608,
+          "skip": 0,
+          "total": 1608
+        },
+        "terms": "https://open.fda.gov/terms/"
+      }
+    }
+  ],
+  "started_utc": "2026-12-24T11:39:04.399742+00:00",
+  "status_counts": {
+    "current": 55,
+    "resolved": 1,
+    "to be discontinued": 15
+  },
+  "unparseable_date_rows": 0,
+  "update_type_counts": {
+    "new": 15,
+    "reverified": 48,
+    "revised": 8
+  },
+  "window_end": "2026-12-23",
+  "window_start": "2026-12-17"
+}
