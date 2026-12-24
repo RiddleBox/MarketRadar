@@ -1,0 +1,42 @@
+{
+  "synthetic_only": true,
+  "pass_count": 25,
+  "checks": [
+    "opaque transport does not leak origin labels",
+    "opaque transport does not leak answer-bearing dates",
+    "model can cite opaque refs unlike old claim-only input",
+    "old blind_input actual branch returns text only",
+    "real contract validates shape, not causal correctness",
+    "unknown token rejected",
+    "broken path rejected",
+    "unsupported hop rejected",
+    "legitimate no signal remains empty",
+    "observed bug-risk: later cutoff changes version lineage without new fact",
+    "ready contract alone cannot reach paper",
+    "unrelated exposure cannot reach paper",
+    "unknown direction abstains",
+    "actual issuance must follow frozen cutoff",
+    "one synthetic reviewed hypothesis opens research episode",
+    "same idea with later snapshot is not new opportunity",
+    "pure reformat/revision preserves hypothesis",
+    "new bytes not automatically new substantive evidence",
+    "approved material revision does not duplicate episode",
+    "quote strictly after actual issuance+latency; earlier cheap bars invalid",
+    "repeat produces no quote episode",
+    "revision produces no quote episode",
+    "no tradable quote is unknown, not zero",
+    "unknown price is not a fill",
+    "window expired before possible quote"
+  ],
+  "same_idea_new_lineage_observed": true,
+  "stable_hypotheses": 1,
+  "material_revisions": 1,
+  "paper_quote_example": {
+    "status": "fixture_quote_observed",
+    "at": "2000-01-01T00:10:00+00:00",
+    "price_invented": 100
+  },
+  "actual_predictions": 0,
+  "actual_returns": null,
+  "actual_orders": 0
+}
