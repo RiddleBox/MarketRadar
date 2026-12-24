@@ -1,0 +1,596 @@
+{
+  "actual_cohort_first_observed_utc": "2026-12-24T11:39:40.593144+00:00",
+  "entries": [
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/01fcd24b43fd88df5790.json",
+      "common_packet_sha256": "d4a3d13e015b7a04617b5816c07369a7668d796d561252c0e452c9fe9a466caa",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "01fcd24b43fd88df5790",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Clindamycin Phosphate Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "TARGET_MISSING",
+      "accepted_primary_source_count": 1,
+      "candidate_enrichment_checked": true,
+      "common_packet_file": "common-enriched-packets/10c0064e1da4c00f0c03.json",
+      "common_packet_sha256": "ae136943d5599c3e52a255c76bd77821f5f45a08a24dd748d1a4f816852fa6ed",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "10c0064e1da4c00f0c03",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "WATCH_ANNOUNCED_DISCONTINUATION",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Fondaparinux Sodium Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "TARGET_MISSING",
+      "accepted_primary_source_count": 1,
+      "candidate_enrichment_checked": true,
+      "common_packet_file": "common-enriched-packets/137148126c521fe15e09.json",
+      "common_packet_sha256": "662f3bd89fbc5bfc34bbfa3364d4ee3e0b24a32ab5c4384f74e4c11aa0888c10",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "137148126c521fe15e09",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "WATCH_CURRENT_RESTRICTION",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Methotrexate Sodium Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/1387c30652b97ed0fed6.json",
+      "common_packet_sha256": "6cda1299928aee4c4d3757e2ac5b0d82ec157ebdb4183100068755d45c3282a0",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "1387c30652b97ed0fed6",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Hydroxocobalamin Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/1613a9fe6a9f9c1f4239.json",
+      "common_packet_sha256": "69a46f123f1be2b45a8d6280a87f6ae38b4a7ca62b2ab2a7a3b8118430a4879a",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "1613a9fe6a9f9c1f4239",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Dobutamine Hydrochloride Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/18c048d4e2fcf7adc1a3.json",
+      "common_packet_sha256": "a08d7178b263ca4121d290616cad3a0d613ae3cd6f2c2d9eb67c3c9b1d3cdf85",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "18c048d4e2fcf7adc1a3",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Rifampin Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "TARGET_MISSING",
+      "accepted_primary_source_count": 1,
+      "candidate_enrichment_checked": true,
+      "common_packet_file": "common-enriched-packets/1f5d39fabf52a7a7c006.json",
+      "common_packet_sha256": "91b6955ebd0f57461ecd2eeb9a102133302219b8a8f85fccd4f559643b2c063d",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "1f5d39fabf52a7a7c006",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "WATCH_STATUS_UPDATE",
+      "label": {
+        "dosage_form": "Powder, For Solution",
+        "generic_name": "Cefotaxime Sodium Powder, for Solution"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "TARGET_MISSING",
+      "accepted_primary_source_count": 1,
+      "candidate_enrichment_checked": true,
+      "common_packet_file": "common-enriched-packets/27b949791dafbe9c978e.json",
+      "common_packet_sha256": "b8caa91c680f70cafda0c0aec3854a04f25912a1acc9be20dfd33faf07eb8de0",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "27b949791dafbe9c978e",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "WATCH_ANNOUNCED_DISCONTINUATION",
+      "label": {
+        "dosage_form": "Capsule",
+        "generic_name": "Atazanavir Sulfate Capsule"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "TARGET_MISSING",
+      "accepted_primary_source_count": 1,
+      "candidate_enrichment_checked": true,
+      "common_packet_file": "common-enriched-packets/2be49daa2c67ea53f7eb.json",
+      "common_packet_sha256": "9ed0a170b333c3d7d2cc835960ab8f734390026e9f7c0663d84364b636bfad25",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "2be49daa2c67ea53f7eb",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "WATCH_ANNOUNCED_DISCONTINUATION",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Cisatracurium Besylate Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/308f59046ce619d4f569.json",
+      "common_packet_sha256": "e0c76476221957bfa01de0ff2d4ab56f628b7fcc45f0ce20f942c34b129ea650",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "308f59046ce619d4f569",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Concentrate",
+        "generic_name": "Cromolyn Sodium Concentrate"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/30db7de5bf60eecbeea4.json",
+      "common_packet_sha256": "34d7b509ce2fd985bfe615632438e5d382eef5c01ff272fd0dc0a7de133e7ef9",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "30db7de5bf60eecbeea4",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Technetium TC-99M Pyrophosphate Kit Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/351470f40e9511352981.json",
+      "common_packet_sha256": "1e07a00f7c1b434a7069c84b506727ae11ade9ea892151043b16aa5668c40f21",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "351470f40e9511352981",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Furosemide Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "TARGET_MISSING",
+      "accepted_primary_source_count": 1,
+      "candidate_enrichment_checked": true,
+      "common_packet_file": "common-enriched-packets/3ad09b3dfc49306b3805.json",
+      "common_packet_sha256": "5ac7bbc329cb9a99322bc4aa451abccd4d42fa791c9ab392f5c4d01f9d1e6ad0",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "3ad09b3dfc49306b3805",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "WATCH_ANNOUNCED_DISCONTINUATION",
+      "label": {
+        "dosage_form": "Capsule",
+        "generic_name": "Methsuximide  Capsule"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "TARGET_MISSING",
+      "accepted_primary_source_count": 1,
+      "candidate_enrichment_checked": true,
+      "common_packet_file": "common-enriched-packets/3e7b4c2cd10f4af50673.json",
+      "common_packet_sha256": "df78584fab8dc5a4799089c129463d975efbbea0268eefe843ec6d5b05a5b48d",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "3e7b4c2cd10f4af50673",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "WATCH_CURRENT_RESTRICTION",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Carboplatin Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/44352289872046f680be.json",
+      "common_packet_sha256": "5b32410388731df77b0d57180438d8b5af2f4f7e395433b207a28a6b08a3fc63",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "44352289872046f680be",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Morphine Sulfate Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/44659b81b56fe2446b88.json",
+      "common_packet_sha256": "cfa9dad3f08525d7d6515e7b3d0f99b89357a070c4de9f87b7c7b19c031fb445",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "44659b81b56fe2446b88",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Remifentanil Hydrochloride Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/468d40c54cc63cd375e4.json",
+      "common_packet_sha256": "2deeabd6d7e1a986093c31a4d520b6d9a315072f46dd3a4dc938e57eeffb93f2",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "468d40c54cc63cd375e4",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Capsule",
+        "generic_name": "Lisdexamfetamine Dimesylate Capsule"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/51bf2f1179f3108465cd.json",
+      "common_packet_sha256": "4bc4e36b55648b21b3f563a5a9dea10a282685128e32a4ddd37b8c391e3b6410",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "51bf2f1179f3108465cd",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Atropine Sulfate Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/6bfdeb2545baa10ab764.json",
+      "common_packet_sha256": "dc72488fb8d1c6175bd081f5eeef74ebdd583108d413aa6fbaa55582b5688fe6",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "6bfdeb2545baa10ab764",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Sodium Bicarbonate Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "TARGET_MISSING",
+      "accepted_primary_source_count": 1,
+      "candidate_enrichment_checked": true,
+      "common_packet_file": "common-enriched-packets/6fe0c7fd5147842543b8.json",
+      "common_packet_sha256": "68abc535bf953005122441cb622cd8f64d6925d0d213da11ba1fd93484eae7e3",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "6fe0c7fd5147842543b8",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "WATCH_STATUS_UPDATE",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Dexamethasone Sodium Phosphate Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "TARGET_MISSING",
+      "accepted_primary_source_count": 1,
+      "candidate_enrichment_checked": true,
+      "common_packet_file": "common-enriched-packets/73ed62549bb969837ee6.json",
+      "common_packet_sha256": "b0f9f6e05e7e025bd73618c237a9c05fc137c700acdc3b5dba3fc5fbbf19dcf0",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "73ed62549bb969837ee6",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "WATCH_ANNOUNCED_DISCONTINUATION",
+      "label": {
+        "dosage_form": "Tablet",
+        "generic_name": "Tofacitinib Citrate Tablet, Extended Release"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "TARGET_MISSING",
+      "accepted_primary_source_count": 1,
+      "candidate_enrichment_checked": true,
+      "common_packet_file": "common-enriched-packets/74517531777e675ecf14.json",
+      "common_packet_sha256": "875f0e6c8d31c97a2f8d06e2d1432a6ae5598ac070b3de3e2a2dc32ba5a9d4ef",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "74517531777e675ecf14",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "WATCH_ANNOUNCED_DISCONTINUATION",
+      "label": {
+        "dosage_form": "Capsule",
+        "generic_name": "Topotecan Hydrochloride Capsule"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/77dc1d9558232f1f048c.json",
+      "common_packet_sha256": "8396eee94e5856ff7b7c27176044c7e7c89abca77e30a2aeac5e76ce78e3a0b9",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "77dc1d9558232f1f048c",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Lorazepam Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/947e3e416fd901a20ad0.json",
+      "common_packet_sha256": "fcf0362e4e7f109cc2cc935ff10418206ca288aa8107d14ddde1c7bc9c3ffed6",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "947e3e416fd901a20ad0",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Rocuronium Bromide Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/a82e99414004faf94e4a.json",
+      "common_packet_sha256": "fd23258539f33293bfed9a60be37a0e69b1407f9d1e8729045ef24dddc556ec3",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "a82e99414004faf94e4a",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Lidocaine Hydrochloride Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/bae0ebccb3997f0a26c0.json",
+      "common_packet_sha256": "505d3d7a1504c787a4a415380ea114909687892ba888ccee7ed6c5ce17b7408c",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "bae0ebccb3997f0a26c0",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Tablet",
+        "generic_name": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/bfcd827a9c9fd5d3d946.json",
+      "common_packet_sha256": "784727f7f82e98cbe998528a5a3d10414b2c3e0b14e4ca43ba6015665874ac85",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "bfcd827a9c9fd5d3d946",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Dextrose Monohydrate 50% Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "TARGET_MISSING",
+      "accepted_primary_source_count": 1,
+      "candidate_enrichment_checked": true,
+      "common_packet_file": "common-enriched-packets/c82d140af94f3bad28da.json",
+      "common_packet_sha256": "f6877f963a1c2b186ccfc08205c20a0ca0ef785f85a063bc134fd78f1498f166",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "c82d140af94f3bad28da",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "WATCH_ANNOUNCED_DISCONTINUATION",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Bivalirudin Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/d89e61259b2c221db487.json",
+      "common_packet_sha256": "2ee0c4c38a740bccbd76cd9cf5a25dcda78e028c22afb126bddd23c33cf7e8c0",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "d89e61259b2c221db487",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Etomidate Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/f4950cf5ce0770366011.json",
+      "common_packet_sha256": "6b5067582123b110f530752d0e3765d99dec7cbc2812b2027fee1a771500a3c9",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "f4950cf5ce0770366011",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Dexmedetomidine Hydrochloride Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    },
+    {
+      "abstention_reason": "NO_NEW_VERSION_SIGNAL",
+      "accepted_primary_source_count": 0,
+      "candidate_enrichment_checked": false,
+      "common_packet_file": "common-enriched-packets/fedd74090391ebf57299.json",
+      "common_packet_sha256": "f2db8006c8a038bef35372e3db747e2a222d7842b7abdd086adde7d62587dfe9",
+      "coordinate_gate_only_not_independent_prediction": true,
+      "eligibility_disposition_both_arms": "ABSTAIN",
+      "family_id": "fedd74090391ebf57299",
+      "forecast_horizon_end_utc": null,
+      "forecast_registered": false,
+      "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+      "label": {
+        "dosage_form": "Injection",
+        "generic_name": "Azacitidine Injection"
+      },
+      "registered_at_utc": "2026-12-24T11:50:21.046202+00:00",
+      "target_id": null
+    }
+  ],
+  "mode": "intake gate coordinator only; no forecasts run; not A/B model results",
+  "register_freeze_utc": "2026-12-24T11:50:21.046202+00:00"
+}
