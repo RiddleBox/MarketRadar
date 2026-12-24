@@ -1,0 +1,31 @@
+{
+  "MED": {
+    "outcome_sources": [
+      "H3",
+      "H4"
+    ],
+    "intermediate": "confirmed: CDC reported a supply disruption",
+    "endpoint": "confirmed operational decision: UR Medicine announced postponement; no case count, revenue or market label",
+    "independence": "Hospital first-party decision is distinct from Baxter; CDC provides intermediate context, not an independent second event.",
+    "comparison": "Direct baseline captures the shortage; graph specifies a new downstream observable and its conditions. One selected case, not a predictive edge."
+  },
+  "HPQ": {
+    "outcome_sources": [
+      "Q3"
+    ],
+    "intermediate": "confirmed supplier reports phased restart",
+    "endpoint": "unresolved: no independent, customer-reported wafer output observation from this evidence set",
+    "independence": "Same issuer as Q2; supply continuity is still an expectation, not independent proof of zero disruption.",
+    "comparison": "Both arms should avoid declaring a chip shortage. The chain explains why not; gives no incremental confirmed endpoint. Missing outcome not scored as correct."
+  },
+  "PORT": {
+    "outcome_sources": [
+      "P3",
+      "P4"
+    ],
+    "intermediate": "confirmed terminal/operator reports redirected cargo arriving; DOT’s convening records regional diversions",
+    "endpoint": "confirmed route substitution; customer deliveries, throughput magnitude, delay, margin unmeasured",
+    "independence": "Distinct historical shock from Helene. DOT triangulates regional routing, not an independent second count of terminal throughput.",
+    "comparison": "Direct baseline already reveals capacity for substitution. The new observable is diverted arrivals vs regular vessel; match is useful for mechanism, not outperformance."
+  }
+}
