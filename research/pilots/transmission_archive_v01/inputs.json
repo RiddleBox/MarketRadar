@@ -1,0 +1,74 @@
+{
+  "H1": {
+    "family": "MED",
+    "publisher": "Baxter; SEC exhibit 99.1",
+    "published_date": "2024-09-29",
+    "archive_use_after": "2024-09-30T08:31:34-04:00",
+    "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828024041545/bax-20240929xex991.htm",
+    "bounded_fact": "North Cove production closed after flooding. Protective allocation and use of global manufacturing network planned; restart time not established.",
+    "timestamp_or_edition_source": "https://www.sec.gov/Archives/edgar/data/10456/000162828024041545/0001628280-24-041545-index.htm",
+    "first_observed_by_this_pilot_utc_day": "2026-12-24",
+    "historical_first_seen": null,
+    "snapshot_basis": "Dated primary-source text retrieved retrospectively; source bytes as of 2024 not available; published date ≠ collector access."
+  },
+  "H2": {
+    "family": "MED",
+    "publisher": "American Hospital Association",
+    "published_date": "2024-10-02",
+    "archive_use_after": "2024-10-03T00:00:00-04:00",
+    "url": "https://www.aha.org/special-bulletin/supply-chain-updates-following-temporary-closure-baxters-plant-north-carolina-due-hurricane-helene",
+    "bounded_fact": "AHA reports roughly 60% of U.S. IV solution supply from this site and allocations for certain products. Alternatives/other facilities being explored. AHA is an industry observer; 60% is its estimate, not our measured market share.",
+    "timestamp_or_edition_source": null,
+    "first_observed_by_this_pilot_utc_day": "2026-12-24",
+    "historical_first_seen": null,
+    "snapshot_basis": "Dated primary-source text retrieved retrospectively; source bytes as of 2024 not available; published date ≠ collector access."
+  },
+  "Q1": {
+    "family": "HPQ",
+    "publisher": "US Geological Survey, Mineral Commodity Summaries 2024, pp. 142–143",
+    "published_date": "2024-01-31",
+    "archive_use_after": "2024-02-02T00:00:00-05:00",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024.pdf#page=146",
+    "bounded_fact": "Two US high-purity-quartz producers around Spruce Pine in 2023. One use: quartz crucibles for silicon ingots later processed into wafers. Not raw quartz directly entering a finished chip. Technical/structural relation only, not a customer relationship.",
+    "timestamp_or_edition_source": "https://www.usgs.gov/publications/mineral-commodity-summaries-2024",
+    "first_observed_by_this_pilot_utc_day": "2026-12-24",
+    "historical_first_seen": null,
+    "snapshot_basis": "Dated primary-source text retrieved retrospectively; source bytes as of 2024 not available; published date ≠ collector access. Jan 31 publisher record; delayed availability convention; stable process description only, no numerical estimates carried forward."
+  },
+  "Q2": {
+    "family": "HPQ",
+    "publisher": "The Quartz Corp",
+    "published_date": "2024-10-02",
+    "archive_use_after": "2024-10-03T00:00:00-04:00",
+    "url": "https://www.thequartzcorp.com/articles/update-on-hurricane-helene-impact-over-the-quartz-corp",
+    "bounded_fact": "Initial inspection: mainly ancillary damage; restoration dependent on infrastructure. Operator reports Norway feedstock and finished product buffers, expects to avoid customer supply disruption. Inventory days and customer-level cover not quantified.",
+    "timestamp_or_edition_source": null,
+    "first_observed_by_this_pilot_utc_day": "2026-12-24",
+    "historical_first_seen": null,
+    "snapshot_basis": "Dated primary-source text retrieved retrospectively; source bytes as of 2024 not available; published date ≠ collector access."
+  },
+  "P1": {
+    "family": "PORT",
+    "publisher": "US Department of Transportation; secretary's briefing",
+    "published_date": "2024-03-27",
+    "archive_use_after": "2024-03-28T00:00:00-04:00",
+    "url": "https://www.transportation.gov/briefing-room/transcript-press-briefing-us-secretary-transportation-pete-buttigieg-press-secretary",
+    "bounded_fact": "Most Baltimore port facilities inside blocked bridge; Sparrows Point can handle some but cannot substitute all throughput. Vehicle import/export and finishing activities exposed.",
+    "timestamp_or_edition_source": null,
+    "first_observed_by_this_pilot_utc_day": "2026-12-24",
+    "historical_first_seen": null,
+    "snapshot_basis": "Dated primary-source text retrieved retrospectively; source bytes as of 2024 not available; published date ≠ collector access."
+  },
+  "P2": {
+    "family": "PORT",
+    "publisher": "Tradepoint Atlantic; March 27 operator release",
+    "published_date": "2024-03-27",
+    "archive_use_after": "2024-03-28T00:00:00-04:00",
+    "url": "https://www.tradepointatlantic.com/wp-content/uploads/2024/03/Tradepoint-Atlantic-Announcement-On-Recovery-Efforts.pdf",
+    "bounded_fact": "Terminal reports normal operations resumed and receipt of a regularly scheduled Volkswagen roll-on/roll-off ship. Additional traffic under discussion, not yet proved by this example.",
+    "timestamp_or_edition_source": null,
+    "first_observed_by_this_pilot_utc_day": "2026-12-24",
+    "historical_first_seen": null,
+    "snapshot_basis": "Dated primary-source text retrieved retrospectively; source bytes as of 2024 not available; published date ≠ collector access."
+  }
+}
