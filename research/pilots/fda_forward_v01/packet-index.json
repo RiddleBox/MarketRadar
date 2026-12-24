@@ -1,0 +1,343 @@
+[
+  {
+    "all_same_family_context_rows": 23,
+    "family_id": "01fcd24b43fd88df5790",
+    "file": "family-packets/01fcd24b43fd88df5790.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Clindamycin Phosphate Injection"
+    },
+    "matched_rows": 4
+  },
+  {
+    "all_same_family_context_rows": 4,
+    "family_id": "10c0064e1da4c00f0c03",
+    "file": "family-packets/10c0064e1da4c00f0c03.json",
+    "intake_gate": "WATCH_ANNOUNCED_DISCONTINUATION",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Fondaparinux Sodium Injection"
+    },
+    "matched_rows": 4
+  },
+  {
+    "all_same_family_context_rows": 15,
+    "family_id": "137148126c521fe15e09",
+    "file": "family-packets/137148126c521fe15e09.json",
+    "intake_gate": "WATCH_CURRENT_RESTRICTION",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Methotrexate Sodium Injection"
+    },
+    "matched_rows": 2
+  },
+  {
+    "all_same_family_context_rows": 3,
+    "family_id": "1387c30652b97ed0fed6",
+    "file": "family-packets/1387c30652b97ed0fed6.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Hydroxocobalamin Injection"
+    },
+    "matched_rows": 1
+  },
+  {
+    "all_same_family_context_rows": 10,
+    "family_id": "1613a9fe6a9f9c1f4239",
+    "file": "family-packets/1613a9fe6a9f9c1f4239.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Dobutamine Hydrochloride Injection"
+    },
+    "matched_rows": 1
+  },
+  {
+    "all_same_family_context_rows": 5,
+    "family_id": "18c048d4e2fcf7adc1a3",
+    "file": "family-packets/18c048d4e2fcf7adc1a3.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Rifampin Injection"
+    },
+    "matched_rows": 1
+  },
+  {
+    "all_same_family_context_rows": 1,
+    "family_id": "1f5d39fabf52a7a7c006",
+    "file": "family-packets/1f5d39fabf52a7a7c006.json",
+    "intake_gate": "WATCH_STATUS_UPDATE",
+    "label": {
+      "dosage_form": "Powder, For Solution",
+      "generic_name": "Cefotaxime Sodium Powder, for Solution"
+    },
+    "matched_rows": 1
+  },
+  {
+    "all_same_family_context_rows": 3,
+    "family_id": "27b949791dafbe9c978e",
+    "file": "family-packets/27b949791dafbe9c978e.json",
+    "intake_gate": "WATCH_ANNOUNCED_DISCONTINUATION",
+    "label": {
+      "dosage_form": "Capsule",
+      "generic_name": "Atazanavir Sulfate Capsule"
+    },
+    "matched_rows": 3
+  },
+  {
+    "all_same_family_context_rows": 6,
+    "family_id": "2be49daa2c67ea53f7eb",
+    "file": "family-packets/2be49daa2c67ea53f7eb.json",
+    "intake_gate": "WATCH_ANNOUNCED_DISCONTINUATION",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Cisatracurium Besylate Injection"
+    },
+    "matched_rows": 3
+  },
+  {
+    "all_same_family_context_rows": 6,
+    "family_id": "308f59046ce619d4f569",
+    "file": "family-packets/308f59046ce619d4f569.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Concentrate",
+      "generic_name": "Cromolyn Sodium Concentrate"
+    },
+    "matched_rows": 1
+  },
+  {
+    "all_same_family_context_rows": 3,
+    "family_id": "30db7de5bf60eecbeea4",
+    "file": "family-packets/30db7de5bf60eecbeea4.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Technetium TC-99M Pyrophosphate Kit Injection"
+    },
+    "matched_rows": 1
+  },
+  {
+    "all_same_family_context_rows": 30,
+    "family_id": "351470f40e9511352981",
+    "file": "family-packets/351470f40e9511352981.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Furosemide Injection"
+    },
+    "matched_rows": 3
+  },
+  {
+    "all_same_family_context_rows": 1,
+    "family_id": "3ad09b3dfc49306b3805",
+    "file": "family-packets/3ad09b3dfc49306b3805.json",
+    "intake_gate": "WATCH_ANNOUNCED_DISCONTINUATION",
+    "label": {
+      "dosage_form": "Capsule",
+      "generic_name": "Methsuximide  Capsule"
+    },
+    "matched_rows": 1
+  },
+  {
+    "all_same_family_context_rows": 35,
+    "family_id": "3e7b4c2cd10f4af50673",
+    "file": "family-packets/3e7b4c2cd10f4af50673.json",
+    "intake_gate": "WATCH_CURRENT_RESTRICTION",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Carboplatin Injection"
+    },
+    "matched_rows": 4
+  },
+  {
+    "all_same_family_context_rows": 24,
+    "family_id": "44352289872046f680be",
+    "file": "family-packets/44352289872046f680be.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Morphine Sulfate Injection"
+    },
+    "matched_rows": 1
+  },
+  {
+    "all_same_family_context_rows": 9,
+    "family_id": "44659b81b56fe2446b88",
+    "file": "family-packets/44659b81b56fe2446b88.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Remifentanil Hydrochloride Injection"
+    },
+    "matched_rows": 3
+  },
+  {
+    "all_same_family_context_rows": 90,
+    "family_id": "468d40c54cc63cd375e4",
+    "file": "family-packets/468d40c54cc63cd375e4.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Capsule",
+      "generic_name": "Lisdexamfetamine Dimesylate Capsule"
+    },
+    "matched_rows": 7
+  },
+  {
+    "all_same_family_context_rows": 17,
+    "family_id": "51bf2f1179f3108465cd",
+    "file": "family-packets/51bf2f1179f3108465cd.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Atropine Sulfate Injection"
+    },
+    "matched_rows": 2
+  },
+  {
+    "all_same_family_context_rows": 11,
+    "family_id": "6bfdeb2545baa10ab764",
+    "file": "family-packets/6bfdeb2545baa10ab764.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Sodium Bicarbonate Injection"
+    },
+    "matched_rows": 1
+  },
+  {
+    "all_same_family_context_rows": 19,
+    "family_id": "6fe0c7fd5147842543b8",
+    "file": "family-packets/6fe0c7fd5147842543b8.json",
+    "intake_gate": "WATCH_STATUS_UPDATE",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Dexamethasone Sodium Phosphate Injection"
+    },
+    "matched_rows": 4
+  },
+  {
+    "all_same_family_context_rows": 1,
+    "family_id": "73ed62549bb969837ee6",
+    "file": "family-packets/73ed62549bb969837ee6.json",
+    "intake_gate": "WATCH_ANNOUNCED_DISCONTINUATION",
+    "label": {
+      "dosage_form": "Tablet",
+      "generic_name": "Tofacitinib Citrate Tablet, Extended Release"
+    },
+    "matched_rows": 1
+  },
+  {
+    "all_same_family_context_rows": 2,
+    "family_id": "74517531777e675ecf14",
+    "file": "family-packets/74517531777e675ecf14.json",
+    "intake_gate": "WATCH_ANNOUNCED_DISCONTINUATION",
+    "label": {
+      "dosage_form": "Capsule",
+      "generic_name": "Topotecan Hydrochloride Capsule"
+    },
+    "matched_rows": 2
+  },
+  {
+    "all_same_family_context_rows": 11,
+    "family_id": "77dc1d9558232f1f048c",
+    "file": "family-packets/77dc1d9558232f1f048c.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Lorazepam Injection"
+    },
+    "matched_rows": 1
+  },
+  {
+    "all_same_family_context_rows": 26,
+    "family_id": "947e3e416fd901a20ad0",
+    "file": "family-packets/947e3e416fd901a20ad0.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Rocuronium Bromide Injection"
+    },
+    "matched_rows": 4
+  },
+  {
+    "all_same_family_context_rows": 65,
+    "family_id": "a82e99414004faf94e4a",
+    "file": "family-packets/a82e99414004faf94e4a.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Lidocaine Hydrochloride Injection"
+    },
+    "matched_rows": 1
+  },
+  {
+    "all_same_family_context_rows": 73,
+    "family_id": "bae0ebccb3997f0a26c0",
+    "file": "family-packets/bae0ebccb3997f0a26c0.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Tablet",
+      "generic_name": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet"
+    },
+    "matched_rows": 4
+  },
+  {
+    "all_same_family_context_rows": 3,
+    "family_id": "bfcd827a9c9fd5d3d946",
+    "file": "family-packets/bfcd827a9c9fd5d3d946.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Dextrose Monohydrate 50% Injection"
+    },
+    "matched_rows": 1
+  },
+  {
+    "all_same_family_context_rows": 1,
+    "family_id": "c82d140af94f3bad28da",
+    "file": "family-packets/c82d140af94f3bad28da.json",
+    "intake_gate": "WATCH_ANNOUNCED_DISCONTINUATION",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Bivalirudin Injection"
+    },
+    "matched_rows": 1
+  },
+  {
+    "all_same_family_context_rows": 18,
+    "family_id": "d89e61259b2c221db487",
+    "file": "family-packets/d89e61259b2c221db487.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Etomidate Injection"
+    },
+    "matched_rows": 2
+  },
+  {
+    "all_same_family_context_rows": 60,
+    "family_id": "f4950cf5ce0770366011",
+    "file": "family-packets/f4950cf5ce0770366011.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Dexmedetomidine Hydrochloride Injection"
+    },
+    "matched_rows": 5
+  },
+  {
+    "all_same_family_context_rows": 9,
+    "family_id": "fedd74090391ebf57299",
+    "file": "family-packets/fedd74090391ebf57299.json",
+    "intake_gate": "NO_NEW_VERSION_SIGNAL_REVERIFIED_ONLY",
+    "label": {
+      "dosage_form": "Injection",
+      "generic_name": "Azacitidine Injection"
+    },
+    "matched_rows": 1
+  }
+]
