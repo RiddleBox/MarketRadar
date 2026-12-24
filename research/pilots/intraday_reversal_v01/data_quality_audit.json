@@ -1,0 +1,246 @@
+{
+  "2022": {
+    "slots": 4379,
+    "excluded_reasons": {
+      "left_endpoint_only_zero_volume": 131,
+      "right_endpoint_only_zero_volume": 131,
+      "both_endpoints_zero_volume": 9,
+      "other": 0
+    },
+    "hour_utc_total_excluded": {
+      "0": [
+        365,
+        20
+      ],
+      "2": [
+        365,
+        33
+      ],
+      "4": [
+        365,
+        39
+      ],
+      "6": [
+        365,
+        41
+      ],
+      "8": [
+        365,
+        34
+      ],
+      "10": [
+        365,
+        24
+      ],
+      "12": [
+        365,
+        27
+      ],
+      "14": [
+        365,
+        23
+      ],
+      "16": [
+        365,
+        11
+      ],
+      "18": [
+        365,
+        7
+      ],
+      "20": [
+        365,
+        5
+      ],
+      "22": [
+        364,
+        7
+      ]
+    },
+    "longest_zero_volume_run_minutes": 145,
+    "zero_volume_runs_>=60min": 4
+  },
+  "2023": {
+    "slots": 4379,
+    "excluded_reasons": {
+      "left_endpoint_only_zero_volume": 199,
+      "right_endpoint_only_zero_volume": 199,
+      "both_endpoints_zero_volume": 28,
+      "other": 0
+    },
+    "hour_utc_total_excluded": {
+      "0": [
+        365,
+        31
+      ],
+      "2": [
+        365,
+        39
+      ],
+      "4": [
+        365,
+        46
+      ],
+      "6": [
+        365,
+        67
+      ],
+      "8": [
+        365,
+        61
+      ],
+      "10": [
+        365,
+        50
+      ],
+      "12": [
+        365,
+        44
+      ],
+      "14": [
+        365,
+        35
+      ],
+      "16": [
+        365,
+        17
+      ],
+      "18": [
+        365,
+        14
+      ],
+      "20": [
+        365,
+        7
+      ],
+      "22": [
+        364,
+        15
+      ]
+    },
+    "longest_zero_volume_run_minutes": 143,
+    "zero_volume_runs_>=60min": 2
+  },
+  "2024": {
+    "slots": 4391,
+    "excluded_reasons": {
+      "left_endpoint_only_zero_volume": 146,
+      "right_endpoint_only_zero_volume": 146,
+      "both_endpoints_zero_volume": 30,
+      "other": 0
+    },
+    "hour_utc_total_excluded": {
+      "0": [
+        366,
+        23
+      ],
+      "2": [
+        366,
+        33
+      ],
+      "4": [
+        366,
+        37
+      ],
+      "6": [
+        366,
+        51
+      ],
+      "8": [
+        366,
+        52
+      ],
+      "10": [
+        366,
+        40
+      ],
+      "12": [
+        366,
+        30
+      ],
+      "14": [
+        366,
+        18
+      ],
+      "16": [
+        366,
+        8
+      ],
+      "18": [
+        366,
+        5
+      ],
+      "20": [
+        366,
+        9
+      ],
+      "22": [
+        365,
+        16
+      ]
+    },
+    "longest_zero_volume_run_minutes": 192,
+    "zero_volume_runs_>=60min": 3
+  },
+  "holdout_combined": {
+    "slots": 8771,
+    "excluded_reasons": {
+      "left_endpoint_only_zero_volume": 345,
+      "right_endpoint_only_zero_volume": 345,
+      "both_endpoints_zero_volume": 58,
+      "other": 0
+    },
+    "hour_utc_total_excluded": {
+      "0": [
+        731,
+        54
+      ],
+      "2": [
+        731,
+        72
+      ],
+      "4": [
+        731,
+        83
+      ],
+      "6": [
+        731,
+        118
+      ],
+      "8": [
+        731,
+        113
+      ],
+      "10": [
+        731,
+        90
+      ],
+      "12": [
+        731,
+        74
+      ],
+      "14": [
+        731,
+        53
+      ],
+      "16": [
+        731,
+        25
+      ],
+      "18": [
+        731,
+        19
+      ],
+      "20": [
+        731,
+        16
+      ],
+      "22": [
+        730,
+        31
+      ]
+    },
+    "longest_zero_volume_run_minutes": 192,
+    "zero_volume_runs_>=60min": 5
+  }
+}
