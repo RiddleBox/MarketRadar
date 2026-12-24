@@ -1,0 +1,332 @@
+{
+  "zip_sha256": "fc9e41cc3b66c62fa8f565a01fb4c8c0d7962c777303c46b8ab7102190b98ea2",
+  "url": "https://mba.tuck.dartmouth.edu/pages/Faculty/ken.french/ftp_202412/F-F_Research_Data_Factors_CSV.zip",
+  "dev_reference_equity_weight": 0.7151898734177216,
+  "segments": {
+    "192801-200612": {
+      "0": {
+        "trend_lag2_primary": {
+          "months": 948,
+          "cagr_pct": 9.149744613954258,
+          "annualized_vol_pct": 13.144558622384427,
+          "max_drawdown_pct": -50.167425229258455,
+          "mean_net_month_pct": 0.8055590717299577,
+          "positive_month_fraction": 0.7257383966244726,
+          "one_way_equity_turnover": 118.0,
+          "avg_exposure": 0.7151898734177216
+        },
+        "trend_lag1_boundary_sensitivity": {
+          "months": 948,
+          "cagr_pct": 9.650775016351453,
+          "annualized_vol_pct": 12.886653505137787,
+          "max_drawdown_pct": -42.96729649031615,
+          "mean_net_month_pct": 0.8409599156118143,
+          "positive_month_fraction": 0.7278481012658228,
+          "one_way_equity_turnover": 118.0,
+          "avg_exposure": 0.7151898734177216
+        },
+        "equity": {
+          "months": 948,
+          "cagr_pct": 9.869321308914092,
+          "annualized_vol_pct": 19.01060874831438,
+          "max_drawdown_pct": -83.7066291291989,
+          "mean_net_month_pct": 0.9374050632911395,
+          "positive_month_fraction": 0.619198312236287,
+          "one_way_equity_turnover": 2.0,
+          "avg_exposure": 1.0
+        },
+        "cash": {
+          "months": 948,
+          "cagr_pct": 3.733955339381878,
+          "annualized_vol_pct": 0.886456562420142,
+          "max_drawdown_pct": -0.08998599580101185,
+          "mean_net_month_pct": 0.3062869198312226,
+          "positive_month_fraction": 0.959915611814346,
+          "one_way_equity_turnover": 0.0,
+          "avg_exposure": 0.0
+        },
+        "frozen_dev_equity_weight": {
+          "months": 948,
+          "cagr_pct": 8.48729071660892,
+          "annualized_vol_pct": 13.593645268041028,
+          "max_drawdown_pct": -70.78768516802103,
+          "mean_net_month_pct": 0.7576562249639481,
+          "positive_month_fraction": 0.6318565400843882,
+          "one_way_equity_turnover": 8.952578728606834,
+          "avg_exposure": 0.7151898734177216
+        }
+      },
+      "10": {
+        "trend_lag2_primary": {
+          "months": 948,
+          "cagr_pct": 8.98675106751552,
+          "annualized_vol_pct": 13.1414463669475,
+          "max_drawdown_pct": -50.36645673217328,
+          "mean_net_month_pct": 0.7929907911392406,
+          "positive_month_fraction": 0.709915611814346,
+          "one_way_equity_turnover": 118.0,
+          "avg_exposure": 0.7151898734177216
+        },
+        "trend_lag1_boundary_sensitivity": {
+          "months": 948,
+          "cagr_pct": 9.487033280144175,
+          "annualized_vol_pct": 12.888053146567511,
+          "max_drawdown_pct": -43.11547884919129,
+          "mean_net_month_pct": 0.82843138185654,
+          "positive_month_fraction": 0.7141350210970464,
+          "one_way_equity_turnover": 118.0,
+          "avg_exposure": 0.7151898734177216
+        },
+        "equity": {
+          "months": 948,
+          "cagr_pct": 9.866538450673868,
+          "annualized_vol_pct": 19.01068375830911,
+          "max_drawdown_pct": -83.7066291291989,
+          "mean_net_month_pct": 0.937193206751055,
+          "positive_month_fraction": 0.619198312236287,
+          "one_way_equity_turnover": 2.0,
+          "avg_exposure": 1.0
+        },
+        "cash": {
+          "months": 948,
+          "cagr_pct": 3.733955339381878,
+          "annualized_vol_pct": 0.886456562420142,
+          "max_drawdown_pct": -0.08998599580101185,
+          "mean_net_month_pct": 0.3062869198312226,
+          "positive_month_fraction": 0.959915611814346,
+          "one_way_equity_turnover": 0.0,
+          "avg_exposure": 0.0
+        },
+        "frozen_dev_equity_weight": {
+          "months": 948,
+          "cagr_pct": 8.474996436617555,
+          "annualized_vol_pct": 13.593397468721099,
+          "max_drawdown_pct": -70.8072256777312,
+          "mean_net_month_pct": 0.7567038078814676,
+          "positive_month_fraction": 0.6318565400843882,
+          "one_way_equity_turnover": 8.952578728606834,
+          "avg_exposure": 0.7151898734177216
+        }
+      },
+      "50": {
+        "trend_lag2_primary": {
+          "months": 948,
+          "cagr_pct": 8.335582548772846,
+          "annualized_vol_pct": 13.139169236069074,
+          "max_drawdown_pct": -51.156626723599686,
+          "mean_net_month_pct": 0.7427176687763712,
+          "positive_month_fraction": 0.6729957805907173,
+          "one_way_equity_turnover": 118.0,
+          "avg_exposure": 0.7151898734177216
+        },
+        "trend_lag1_boundary_sensitivity": {
+          "months": 948,
+          "cagr_pct": 8.832875700583,
+          "annualized_vol_pct": 12.903945512747317,
+          "max_drawdown_pct": -43.79604412597382,
+          "mean_net_month_pct": 0.7783172468354429,
+          "positive_month_fraction": 0.680379746835443,
+          "one_way_equity_turnover": 118.0,
+          "avg_exposure": 0.7151898734177216
+        },
+        "equity": {
+          "months": 948,
+          "cagr_pct": 9.855379799388864,
+          "annualized_vol_pct": 19.011117951159,
+          "max_drawdown_pct": -83.70662912919892,
+          "mean_net_month_pct": 0.9363457805907175,
+          "positive_month_fraction": 0.619198312236287,
+          "one_way_equity_turnover": 2.0,
+          "avg_exposure": 1.0
+        },
+        "cash": {
+          "months": 948,
+          "cagr_pct": 3.733955339381878,
+          "annualized_vol_pct": 0.886456562420142,
+          "max_drawdown_pct": -0.08998599580101185,
+          "mean_net_month_pct": 0.3062869198312226,
+          "positive_month_fraction": 0.959915611814346,
+          "one_way_equity_turnover": 0.0,
+          "avg_exposure": 0.0
+        },
+        "frozen_dev_equity_weight": {
+          "months": 948,
+          "cagr_pct": 8.42581748954867,
+          "annualized_vol_pct": 13.592506644476076,
+          "max_drawdown_pct": -70.88526345379154,
+          "mean_net_month_pct": 0.7528941447877824,
+          "positive_month_fraction": 0.6318565400843882,
+          "one_way_equity_turnover": 8.952578728606834,
+          "avg_exposure": 0.7151898734177216
+        }
+      }
+    },
+    "200701-202412": {
+      "0": {
+        "trend_lag2_primary": {
+          "months": 216,
+          "cagr_pct": 10.271090563330642,
+          "annualized_vol_pct": 12.032973904314435,
+          "max_drawdown_pct": -21.06273140020819,
+          "mean_net_month_pct": 0.8781481481481483,
+          "positive_month_fraction": 0.6990740740740741,
+          "one_way_equity_turnover": 28.0,
+          "avg_exposure": 0.7777777777777778
+        },
+        "trend_lag1_boundary_sensitivity": {
+          "months": 216,
+          "cagr_pct": 9.566256764683768,
+          "annualized_vol_pct": 10.884615300163718,
+          "max_drawdown_pct": -17.752859670219745,
+          "mean_net_month_pct": 0.8133333333333336,
+          "positive_month_fraction": 0.7037037037037037,
+          "one_way_equity_turnover": 28.0,
+          "avg_exposure": 0.7777777777777778
+        },
+        "equity": {
+          "months": 216,
+          "cagr_pct": 10.392985967174484,
+          "annualized_vol_pct": 16.13904097576963,
+          "max_drawdown_pct": -50.39438244018957,
+          "mean_net_month_pct": 0.9365740740740746,
+          "positive_month_fraction": 0.6574074074074074,
+          "one_way_equity_turnover": 2.0,
+          "avg_exposure": 1.0
+        },
+        "cash": {
+          "months": 216,
+          "cagr_pct": 1.2974293802184622,
+          "annualized_vol_pct": 0.5182518817330979,
+          "max_drawdown_pct": 0.0,
+          "mean_net_month_pct": 0.10759259259259235,
+          "positive_month_fraction": 0.6805555555555556,
+          "one_way_equity_turnover": 0.0,
+          "avg_exposure": 0.0
+        },
+        "frozen_dev_equity_weight": {
+          "months": 216,
+          "cagr_pct": 8.018672750261025,
+          "annualized_vol_pct": 11.541636782622106,
+          "max_drawdown_pct": -38.48753668389111,
+          "mean_net_month_pct": 0.7004717533989697,
+          "positive_month_fraction": 0.6574074074074074,
+          "one_way_equity_turnover": 3.0338894619206855,
+          "avg_exposure": 0.7151898734177216
+        }
+      },
+      "10": {
+        "trend_lag2_primary": {
+          "months": 216,
+          "cagr_pct": 10.099605410851265,
+          "annualized_vol_pct": 12.021003967433922,
+          "max_drawdown_pct": -21.22052700013919,
+          "mean_net_month_pct": 0.8649612500000002,
+          "positive_month_fraction": 0.6805555555555556,
+          "one_way_equity_turnover": 28.0,
+          "avg_exposure": 0.7777777777777778
+        },
+        "trend_lag1_boundary_sensitivity": {
+          "months": 216,
+          "cagr_pct": 9.395867715732686,
+          "annualized_vol_pct": 10.896205134339883,
+          "max_drawdown_pct": -18.245110448803093,
+          "mean_net_month_pct": 0.8003750462962967,
+          "positive_month_fraction": 0.6898148148148148,
+          "one_way_equity_turnover": 28.0,
+          "avg_exposure": 0.7777777777777778
+        },
+        "equity": {
+          "months": 216,
+          "cagr_pct": 10.380714624904396,
+          "annualized_vol_pct": 16.14001276187988,
+          "max_drawdown_pct": -50.394382440189545,
+          "mean_net_month_pct": 0.935652592592593,
+          "positive_month_fraction": 0.6574074074074074,
+          "one_way_equity_turnover": 2.0,
+          "avg_exposure": 1.0
+        },
+        "cash": {
+          "months": 216,
+          "cagr_pct": 1.2974293802184622,
+          "annualized_vol_pct": 0.5182518817330979,
+          "max_drawdown_pct": 0.0,
+          "mean_net_month_pct": 0.10759259259259235,
+          "positive_month_fraction": 0.6805555555555556,
+          "one_way_equity_turnover": 0.0,
+          "avg_exposure": 0.0
+        },
+        "frozen_dev_equity_weight": {
+          "months": 216,
+          "cagr_pct": 8.000464697644682,
+          "annualized_vol_pct": 11.542062672750076,
+          "max_drawdown_pct": -38.49807003776138,
+          "mean_net_month_pct": 0.6990625512725097,
+          "positive_month_fraction": 0.6574074074074074,
+          "one_way_equity_turnover": 3.0338894619206855,
+          "avg_exposure": 0.7151898734177216
+        },
+        "paired_primary_minus_reference": {
+          "months": 216,
+          "mean_monthly_difference_pct_points": 0.16589869872749055,
+          "descriptive_p025": -0.2197717253925169,
+          "descriptive_p975": 0.5468283158981242,
+          "block_months": 12,
+          "draws": 3000,
+          "seed": 971
+        }
+      },
+      "50": {
+        "trend_lag2_primary": {
+          "months": 216,
+          "cagr_pct": 9.414618609635706,
+          "annualized_vol_pct": 11.984768631133342,
+          "max_drawdown_pct": -21.850130654491117,
+          "mean_net_month_pct": 0.8122136574074075,
+          "positive_month_fraction": 0.6527777777777778,
+          "one_way_equity_turnover": 28.0,
+          "avg_exposure": 0.7777777777777778
+        },
+        "trend_lag1_boundary_sensitivity": {
+          "months": 216,
+          "cagr_pct": 8.715259232049434,
+          "annualized_vol_pct": 10.954868390764723,
+          "max_drawdown_pct": -20.189636050814265,
+          "mean_net_month_pct": 0.7485418981481483,
+          "positive_month_fraction": 0.6527777777777778,
+          "one_way_equity_turnover": 28.0,
+          "avg_exposure": 0.7777777777777778
+        },
+        "equity": {
+          "months": 216,
+          "cagr_pct": 10.331519812279977,
+          "annualized_vol_pct": 16.144578171821227,
+          "max_drawdown_pct": -50.39438244018957,
+          "mean_net_month_pct": 0.931966666666667,
+          "positive_month_fraction": 0.6574074074074074,
+          "one_way_equity_turnover": 2.0,
+          "avg_exposure": 1.0
+        },
+        "cash": {
+          "months": 216,
+          "cagr_pct": 1.2974293802184622,
+          "annualized_vol_pct": 0.5182518817330979,
+          "max_drawdown_pct": 0.0,
+          "mean_net_month_pct": 0.10759259259259235,
+          "positive_month_fraction": 0.6805555555555556,
+          "one_way_equity_turnover": 0.0,
+          "avg_exposure": 0.0
+        },
+        "frozen_dev_equity_weight": {
+          "months": 216,
+          "cagr_pct": 7.92760101483263,
+          "annualized_vol_pct": 11.544251479269244,
+          "max_drawdown_pct": -38.540187509874144,
+          "mean_net_month_pct": 0.6934258240125291,
+          "positive_month_fraction": 0.6574074074074074,
+          "one_way_equity_turnover": 3.0338894619206855,
+          "avg_exposure": 0.7151898734177216
+        }
+      }
+    }
+  }
+}
