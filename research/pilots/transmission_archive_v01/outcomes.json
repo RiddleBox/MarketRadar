@@ -1,0 +1,62 @@
+{
+  "H3": {
+    "family": "MED",
+    "publisher": "Centers for Disease Control and Prevention; HAN 00518",
+    "published_date": "2024-10-12",
+    "archive_use_after": "2024-10-12T08:30:00-04:00",
+    "url": "https://www.cdc.gov/han/2024/han00518.html",
+    "bounded_fact": "CDC reports an actual distribution disruption for IV and PD solutions; recommends planning. That alone is not proof a hospital postponed a procedure.",
+    "timestamp_or_edition_source": null,
+    "first_observed_by_this_pilot_utc_day": "2026-12-24",
+    "historical_first_seen": null,
+    "snapshot_basis": "Dated primary-source text retrieved retrospectively; source bytes as of 2024 not available; published date ≠ collector access."
+  },
+  "H4": {
+    "family": "MED",
+    "publisher": "University of Rochester Medicine; operator decision",
+    "published_date": "2024-10-15",
+    "archive_use_after": "2024-10-16T00:00:00-04:00",
+    "url": "https://www.urmc.rochester.edu/news/story/ur-medicine-pauses-some-elective-semi-elective-surgeries-to-conserve-iv-fluids-supply",
+    "bounded_fact": "UR Medicine announces selected elective and semi-elective procedures requiring sterile fluids will be paused starting Oct 16. Incoming shipments below use despite lower consumption. Decision, not a count of completed cancellations or lost revenue.",
+    "timestamp_or_edition_source": null,
+    "first_observed_by_this_pilot_utc_day": "2026-12-24",
+    "historical_first_seen": null,
+    "snapshot_basis": "Dated primary-source text retrieved retrospectively; source bytes as of 2024 not available; published date ≠ collector access."
+  },
+  "Q3": {
+    "family": "HPQ",
+    "publisher": "The Quartz Corp",
+    "published_date": "2024-10-23",
+    "archive_use_after": "2024-10-24T00:00:00-04:00",
+    "url": "https://www.thequartzcorp.com/articles/the-quartz-corp-start-phased-return-to-operations",
+    "bounded_fact": "Operator reports preserved assets and gradual restart. Still expects supply continuity; this is not a measured record of deliveries, not independent corroboration, and not proof no fab lost output.",
+    "timestamp_or_edition_source": null,
+    "first_observed_by_this_pilot_utc_day": "2026-12-24",
+    "historical_first_seen": null,
+    "snapshot_basis": "Dated primary-source text retrieved retrospectively; source bytes as of 2024 not available; published date ≠ collector access."
+  },
+  "P3": {
+    "family": "PORT",
+    "publisher": "Tradepoint Atlantic; April 2 operator release",
+    "published_date": "2024-04-02",
+    "archive_use_after": "2024-04-03T00:00:00-04:00",
+    "url": "https://www.tradepointatlantic.com/wp-content/uploads/2024/04/PR-Tradepoint-Atlantic-Recovery-Operations-At-Port-of-Baltimore.pdf",
+    "bounded_fact": "Terminal reports that diverted cargo is already arriving. Nine additional diverted vessels and 10,000 automobiles are forecasts over the next 15 days, not historical volumes or additive counts.",
+    "timestamp_or_edition_source": null,
+    "first_observed_by_this_pilot_utc_day": "2026-12-24",
+    "historical_first_seen": null,
+    "snapshot_basis": "Dated primary-source text retrieved retrospectively; source bytes as of 2024 not available; published date ≠ collector access."
+  },
+  "P4": {
+    "family": "PORT",
+    "publisher": "US Department of Transportation; East Coast ports meeting",
+    "published_date": "2024-04-03",
+    "archive_use_after": "2024-04-04T00:00:00-04:00",
+    "url": "https://www.transportation.gov/briefing-room/readout-usdot-and-necs-convening-east-coast-ports",
+    "bounded_fact": "Participants report diversions of containers and roll-on/roll-off cargo spread across East Coast ports. Sufficient container capacity is not proof of surplus vehicle terminal capacity or on-time dealer deliveries.",
+    "timestamp_or_edition_source": null,
+    "first_observed_by_this_pilot_utc_day": "2026-12-24",
+    "historical_first_seen": null,
+    "snapshot_basis": "Dated primary-source text retrieved retrospectively; source bytes as of 2024 not available; published date ≠ collector access."
+  }
+}
