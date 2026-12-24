@@ -1,0 +1,68 @@
+{
+  "MED": {
+    "shock": "Helene",
+    "decision": "2024-10-03T23:59:59-04:00",
+    "horizon": "2024-11-02T23:59:59-04:00",
+    "evidence": [
+      "H1",
+      "H2"
+    ],
+    "direct": "North Cove was closed; protective allocations were imposed. Some supply disruption is already public. Do not assume all hospitals or all solutions are affected.",
+    "chain": "With continuing use of a concentrated source, a subset of institutions can consume usable inventory faster than deliveries arrive. Watch for a hospital announcement postponing selected fluid-dependent elective procedures in the next 30 days.",
+    "offset": "Stock on hand, conservation, substitute/other-site products; unknown shipment rates, product mix and inventory per hospital.",
+    "breaks_if": "Supply/usage rebalances before hospitals reschedule any procedures; an expectation or a national warning alone does not validate a hospital operational decision.",
+    "not_tradeable": "Supplier news and downstream clinical operations do not establish issuer margin changes, customer exposures or market surprise.",
+    "arm_direct_evidence_ids": [
+      "H1",
+      "H2"
+    ],
+    "arm_graph_evidence_ids": [
+      "H1",
+      "H2"
+    ]
+  },
+  "HPQ": {
+    "shock": "Helene",
+    "decision": "2024-10-03T23:59:59-04:00",
+    "horizon": "2024-11-02T23:59:59-04:00",
+    "evidence": [
+      "Q1",
+      "Q2"
+    ],
+    "direct": "Local HPQ operations affected; TQC already publicly expects inventories to cushion deliveries. A downstream manufacturing halt is not directly observed.",
+    "chain": "HPQ → crucible → silicon ingot → wafer is a physical path, not immediate same-day exposure. Buffers in Norway and downstream interrupt timing. Abstain on wafer output; monitor actual delayed deliveries and a named wafer maker attributing a production loss within 30 days.",
+    "offset": "Inventory cover (days, grades and locations unknown), duration of infrastructure outage, other suppliers or agreements; supplier assurance is not customer confirmation.",
+    "breaks_if": "Documented customer allocation or inventory exhaustion followed by attributable production interruption overrides abstention; a mine reopening alone settles neither endpoint.",
+    "not_tradeable": "No verified customer-grade mapping, inventory duration or measurable customer production outcome; no defensible semiconductor stock basket.",
+    "arm_direct_evidence_ids": [
+      "Q1",
+      "Q2"
+    ],
+    "arm_graph_evidence_ids": [
+      "Q1",
+      "Q2"
+    ]
+  },
+  "PORT": {
+    "shock": "Baltimore bridge collapse",
+    "decision": "2024-03-28T23:59:59-04:00",
+    "horizon": "2024-04-27T23:59:59-04:00",
+    "evidence": [
+      "P1",
+      "P2"
+    ],
+    "direct": "Main route largely blocked but an unaffected terminal reports a regular Volkswagen vessel. Partial rather than total closure is already explicit.",
+    "chain": "Upstream blockage reroutes some cargo to Sparrows Point/other routes before normal access returns. Test for arrival of *diverted* cargo, not merely a scheduled car ship. Remain agnostic on automaker deliveries and pricing.",
+    "offset": "Berth capacity, truck/rail access, storage and inland finishing; handling containers ≠ handling all roll-on/roll-off cargo. Terminal throughput does not equal dealer delivery.",
+    "breaks_if": "Only scheduled ships arrive or port reopens before any documented diversion. Automotive sales/profit claim would need separate manufacturer or dealer evidence.",
+    "not_tradeable": "No firm-level counterfactual for volumes or margin; a generic auto-sector proxy is a different experiment.",
+    "arm_direct_evidence_ids": [
+      "P1",
+      "P2"
+    ],
+    "arm_graph_evidence_ids": [
+      "P1",
+      "P2"
+    ]
+  }
+}
