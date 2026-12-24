@@ -1,0 +1,470 @@
+{
+  "research_only": true,
+  "dataset": {
+    "zip_sha256": "6f6a6f96da1b3e31bc01e10238ea0b754b6badfdfbffac224684c3304f5516cd",
+    "csv_sha256": "c3ea6522e69673da38baf88755644d546363e8a96ac60f9e7dafe003c890817f",
+    "csv_rows": 7710039,
+    "global_out_of_order_rows": 0,
+    "duplicate_rows_in_window": 0,
+    "malformed_ohlcv_rows_in_window": 0,
+    "calibration": {
+      "expected_minutes": 525600,
+      "valid_minutes": 525600,
+      "missing_or_invalid_minutes": 0,
+      "coverage": 1.0,
+      "valid_zero_volume_minutes": 13998
+    },
+    "holdout_2023": {
+      "expected_minutes": 525600,
+      "valid_minutes": 525600,
+      "missing_or_invalid_minutes": 0,
+      "coverage": 1.0,
+      "valid_zero_volume_minutes": 20735
+    },
+    "holdout_2024": {
+      "expected_minutes": 527040,
+      "valid_minutes": 527040,
+      "missing_or_invalid_minutes": 0,
+      "coverage": 1.0,
+      "valid_zero_volume_minutes": 17565
+    },
+    "holdout_total": {
+      "expected_minutes": 1052640,
+      "valid_minutes": 1052640,
+      "missing_or_invalid_minutes": 0,
+      "coverage": 1.0,
+      "valid_zero_volume_minutes": 38300
+    }
+  },
+  "calibration": {
+    "start": "2022-01-01T00:00:00+00:00",
+    "stop": "2023-01-01T00:00:00+00:00",
+    "scheduled": 4379,
+    "valid_returns": 4108,
+    "sigma": 0.009789365574192637,
+    "sigma_multiple": 2,
+    "absolute_threshold": 0.019578731148385275,
+    "negative_signals": 111,
+    "random_frequency": 0.027020447906523856,
+    "positive_signals": 115
+  },
+  "holdout": {
+    "start": "2023-01-01T00:00:00+00:00",
+    "stop": "2025-01-01T00:00:00+00:00"
+  },
+  "cost_assumption_bps_one_way": [
+    0,
+    15,
+    35,
+    65
+  ],
+  "primary_cost_bps": 35,
+  "strategies": {
+    "reversal": {
+      "audit": {
+        "scheduled_slots": 8771,
+        "missing_signal_slots": 748,
+        "signals": 100,
+        "entry_unavailable": 1,
+        "prior_delayed_exit_overlap": 0,
+        "delayed_exits": 1,
+        "unresolved_exits": 0,
+        "filled_roundtrips": 99
+      },
+      "costs": {
+        "0": {
+          "roundtrips": 99,
+          "gross_expectation_bps": 29.771480220987875,
+          "net_expectation_bps": 29.771480220987875,
+          "win_rate": 0.6464646464646465,
+          "mean_win_bps": 97.98308459364021,
+          "mean_loss_bps": -94.9583106318621,
+          "profit_factor": 1.886818202419766,
+          "break_even_one_way_bps": 14.852584568975091,
+          "net_total_return": 0.3315153959675645,
+          "exit_equity_drawdown": -0.03351942586786716,
+          "marked_drawdown": -0.07495830227856048,
+          "missing_mark_minutes": 0,
+          "exposure": 0.01128685970512236
+        },
+        "15": {
+          "roundtrips": 99,
+          "gross_expectation_bps": 29.771480220987875,
+          "net_expectation_bps": -0.29526723384369497,
+          "win_rate": 0.5353535353535354,
+          "mean_win_bps": 84.85813464033632,
+          "mean_loss_bps": -98.40679548018151,
+          "profit_factor": 0.9935424536999288,
+          "break_even_one_way_bps": 14.852584568975091,
+          "net_total_return": -0.010846036876751564,
+          "exit_equity_drawdown": -0.09604574888855932,
+          "marked_drawdown": -0.14794746838722217,
+          "missing_mark_minutes": 0,
+          "exposure": 0.01128685970512236
+        },
+        "35": {
+          "roundtrips": 99,
+          "gross_expectation_bps": 29.771480220987875,
+          "net_expectation_bps": -40.3140554399247,
+          "win_rate": 0.3333333333333333,
+          "mean_win_bps": 87.18810615252023,
+          "mean_loss_bps": -104.06513623614717,
+          "profit_factor": 0.41891121900167816,
+          "break_even_one_way_bps": 14.852584568975091,
+          "net_total_return": -0.33495322211719936,
+          "exit_equity_drawdown": -0.3435491358770477,
+          "marked_drawdown": -0.35179121917341727,
+          "missing_mark_minutes": 0,
+          "exposure": 0.01128685970512236
+        },
+        "65": {
+          "roundtrips": 99,
+          "gross_expectation_bps": 29.771480220987875,
+          "net_expectation_bps": -100.19179117684449,
+          "win_rate": 0.15151515151515152,
+          "mean_win_bps": 96.25380386322391,
+          "mean_loss_bps": -135.27136171971387,
+          "profit_factor": 0.12706443583309512,
+          "break_even_one_way_bps": 14.852584568975091,
+          "net_total_return": -0.6339126361396745,
+          "exit_equity_drawdown": -0.6339126361396745,
+          "marked_drawdown": -0.638525991334786,
+          "missing_mark_minutes": 0,
+          "exposure": 0.01128685970512236
+        }
+      },
+      "entry_year_at_primary": {
+        "2023": {
+          "roundtrips": 34,
+          "gross_expectation_bps": 34.119779683831425,
+          "net_expectation_bps": -35.99614080665258,
+          "win_rate": 0.3235294117647059,
+          "mean_win_bps": 60.57112952991646,
+          "mean_loss_bps": -82.18048748935952,
+          "profit_factor": 0.35250218104724745,
+          "break_even_one_way_bps": 17.016357623947933,
+          "net_total_return": -0.11710298541135877,
+          "exit_equity_drawdown": -0.11710298541135877,
+          "marked_drawdown": -0.12392974145342639,
+          "missing_mark_minutes": 0,
+          "exposure": 0.007762557077625571
+        },
+        "2024": {
+          "roundtrips": 65,
+          "gross_expectation_bps": 27.496985117346632,
+          "net_expectation_bps": -42.572656940405494,
+          "win_rate": 0.3384615384615385,
+          "mean_win_bps": 100.49659446382213,
+          "mean_loss_bps": -115.77087858908008,
+          "profit_factor": 0.4441260437032374,
+          "break_even_one_way_bps": 13.720204214460185,
+          "net_total_return": -0.24674478801736788,
+          "exit_equity_drawdown": -0.2564808202134371,
+          "marked_drawdown": -0.26515328744237354,
+          "missing_mark_minutes": 0,
+          "exposure": 0.014801533090467518
+        }
+      }
+    },
+    "mirror_positive_shock": {
+      "audit": {
+        "scheduled_slots": 8771,
+        "missing_signal_slots": 748,
+        "signals": 112,
+        "entry_unavailable": 0,
+        "prior_delayed_exit_overlap": 0,
+        "delayed_exits": 0,
+        "unresolved_exits": 0,
+        "filled_roundtrips": 112
+      },
+      "costs": {
+        "0": {
+          "roundtrips": 112,
+          "gross_expectation_bps": 16.367282064710405,
+          "net_expectation_bps": 16.367282064710405,
+          "win_rate": 0.5625,
+          "mean_win_bps": 81.32569859869024,
+          "mean_loss_bps": -67.15068205040653,
+          "profit_factor": 1.5571191429677713,
+          "break_even_one_way_bps": 8.173608917545483,
+          "net_total_return": 0.193095469185534,
+          "exit_equity_drawdown": -0.0830023821105329,
+          "marked_drawdown": -0.10348876931305606,
+          "missing_mark_minutes": 0,
+          "exposure": 0.012767897856817145
+        },
+        "15": {
+          "roundtrips": 112,
+          "gross_expectation_bps": 16.367282064710405,
+          "net_expectation_bps": -13.659282955098096,
+          "win_rate": 0.4017857142857143,
+          "mean_win_bps": 77.2640076217797,
+          "mean_loss_bps": -74.72716468583691,
+          "profit_factor": 0.6944427328476549,
+          "break_even_one_way_bps": 8.173608917545483,
+          "net_total_return": -0.1476014568766606,
+          "exit_equity_drawdown": -0.18831545129725058,
+          "marked_drawdown": -0.20017046349445566,
+          "missing_mark_minutes": 0,
+          "exposure": 0.012767897856817145
+        },
+        "35": {
+          "roundtrips": 112,
+          "gross_expectation_bps": 16.367282064710405,
+          "net_expectation_bps": -53.62458841053574,
+          "win_rate": 0.22321428571428573,
+          "mean_win_bps": 85.01507323399471,
+          "mean_loss_bps": -93.46357164172265,
+          "profit_factor": 0.26138118109853253,
+          "break_even_one_way_bps": 8.173608917545483,
+          "net_total_return": -0.45600979912313866,
+          "exit_equity_drawdown": -0.467862812890228,
+          "marked_drawdown": -0.47364672479998615,
+          "missing_mark_minutes": 0,
+          "exposure": 0.012767897856817145
+        },
+        "65": {
+          "roundtrips": 112,
+          "gross_expectation_bps": 16.367282064710405,
+          "net_expectation_bps": -113.42230108446242,
+          "win_rate": 0.08928571428571429,
+          "mean_win_bps": 117.58832201445158,
+          "mean_loss_bps": -136.07040138827747,
+          "profit_factor": 0.08472281074019881,
+          "break_even_one_way_bps": 8.173608917545483,
+          "net_total_return": -0.7231284064438103,
+          "exit_equity_drawdown": -0.7242169801651432,
+          "marked_drawdown": -0.7288545134029565,
+          "missing_mark_minutes": 0,
+          "exposure": 0.012767897856817145
+        }
+      },
+      "entry_year_at_primary": {
+        "2023": {
+          "roundtrips": 43,
+          "gross_expectation_bps": 21.112299111489275,
+          "net_expectation_bps": -48.91272835662542,
+          "win_rate": 0.20930232558139536,
+          "mean_win_bps": 110.65948564502183,
+          "mean_loss_bps": -91.15243206294382,
+          "profit_factor": 0.3213541989550084,
+          "break_even_one_way_bps": 10.539464064905912,
+          "net_total_return": -0.19220576945243473,
+          "exit_equity_drawdown": -0.19893272584886734,
+          "marked_drawdown": -0.2090886995705009,
+          "missing_mark_minutes": 0,
+          "exposure": 0.009817351598173516
+        },
+        "2024": {
+          "roundtrips": 69,
+          "gross_expectation_bps": 13.410242455848213,
+          "net_expectation_bps": -56.560964965871165,
+          "win_rate": 0.2318840579710145,
+          "mean_win_bps": 70.59009125279195,
+          "mean_loss_bps": -94.94618948471286,
+          "profit_factor": 0.22444519725237708,
+          "break_even_one_way_bps": 6.698384957819492,
+          "net_total_return": -0.3265733025746961,
+          "exit_equity_drawdown": -0.3357147342292043,
+          "marked_drawdown": -0.34285766362783776,
+          "missing_mark_minutes": 0,
+          "exposure": 0.015710382513661202
+        }
+      }
+    },
+    "random_train_frequency": {
+      "audit": {
+        "scheduled_slots": 8771,
+        "missing_signal_slots": 748,
+        "signals": 221,
+        "entry_unavailable": 7,
+        "prior_delayed_exit_overlap": 0,
+        "delayed_exits": 10,
+        "unresolved_exits": 0,
+        "filled_roundtrips": 214
+      },
+      "costs": {
+        "0": {
+          "roundtrips": 214,
+          "gross_expectation_bps": 9.432727433749724,
+          "net_expectation_bps": 9.432727433749724,
+          "win_rate": 0.5700934579439252,
+          "mean_win_bps": 48.586170641239164,
+          "mean_loss_bps": -42.95504557592018,
+          "profit_factor": 1.516410997211485,
+          "break_even_one_way_bps": 4.713029724485729,
+          "net_total_return": 0.21628823843304135,
+          "exit_equity_drawdown": -0.050002002440348026,
+          "marked_drawdown": -0.06879678221444963,
+          "missing_mark_minutes": 0,
+          "exposure": 0.024406254749962
+        },
+        "15": {
+          "roundtrips": 214,
+          "gross_expectation_bps": 9.432727433749724,
+          "net_expectation_bps": -20.57304952491388,
+          "win_rate": 0.3037383177570093,
+          "mean_win_bps": 49.39449490480012,
+          "mean_loss_bps": -51.09580380633274,
+          "profit_factor": 0.421716313545926,
+          "break_even_one_way_bps": 4.713029724485729,
+          "net_total_return": -0.3602502459583342,
+          "exit_equity_drawdown": -0.36748645763609245,
+          "marked_drawdown": -0.3730553119664053,
+          "missing_mark_minutes": 0,
+          "exposure": 0.024406254749962
+        },
+        "35": {
+          "roundtrips": 214,
+          "gross_expectation_bps": 9.432727433749724,
+          "net_expectation_bps": -60.51068610737397,
+          "win_rate": 0.10747663551401869,
+          "mean_win_bps": 72.56165987120258,
+          "mean_loss_bps": -76.53510473306643,
+          "profit_factor": 0.11416710715024175,
+          "break_even_one_way_bps": 4.713029724485729,
+          "net_total_return": -0.72877969080165,
+          "exit_equity_drawdown": -0.72877969080165,
+          "marked_drawdown": -0.7294467458194688,
+          "missing_mark_minutes": 0,
+          "exposure": 0.024406254749962
+        },
+        "65": {
+          "roundtrips": 214,
+          "gross_expectation_bps": 9.432727433749724,
+          "net_expectation_bps": -120.26699949015372,
+          "win_rate": 0.04205607476635514,
+          "mean_win_bps": 88.71867273075551,
+          "mean_loss_bps": -129.44198022180342,
+          "profit_factor": 0.030090439849673696,
+          "break_even_one_way_bps": 4.713029724485729,
+          "net_total_return": -0.925374803804969,
+          "exit_equity_drawdown": -0.925374803804969,
+          "marked_drawdown": -0.925374803804969,
+          "missing_mark_minutes": 0,
+          "exposure": 0.024406254749962
+        }
+      },
+      "entry_year_at_primary": {
+        "2023": {
+          "roundtrips": 108,
+          "gross_expectation_bps": 8.292800861530262,
+          "net_expectation_bps": -61.64264715768843,
+          "win_rate": 0.08333333333333333,
+          "mean_win_bps": 103.80395964741841,
+          "mean_loss_bps": -76.68324777633451,
+          "profit_factor": 0.12306108410842591,
+          "break_even_one_way_bps": 4.143823316181683,
+          "net_total_return": -0.4885778824811591,
+          "exit_equity_drawdown": -0.4885778824811591,
+          "marked_drawdown": -0.49105953423202264,
+          "missing_mark_minutes": 0,
+          "exposure": 0.024670852359208524
+        },
+        "2024": {
+          "roundtrips": 106,
+          "gross_expectation_bps": 10.594162054501629,
+          "net_expectation_bps": -59.35736730139321,
+          "win_rate": 0.1320754716981132,
+          "mean_win_bps": 52.477324300778115,
+          "mean_loss_bps": -76.37568993650623,
+          "profit_factor": 0.10455787425998758,
+          "break_even_one_way_bps": 5.29287587947902,
+          "net_total_return": -0.4696742672879052,
+          "exit_equity_drawdown": -0.4696742672879052,
+          "marked_drawdown": -0.472226755567825,
+          "missing_mark_minutes": 0,
+          "exposure": 0.024142380085003037
+        }
+      }
+    }
+  },
+  "buy_and_hold_context": {
+    "0": {
+      "roundtrips": 1,
+      "gross_expectation_bps": 46484.99879022502,
+      "net_expectation_bps": 46484.99879022502,
+      "win_rate": 1.0,
+      "mean_win_bps": 46484.99879022502,
+      "mean_loss_bps": null,
+      "profit_factor": null,
+      "break_even_one_way_bps": 5792.409769078811,
+      "net_total_return": 4.648499879022502,
+      "exit_equity_drawdown": 0.0,
+      "marked_drawdown": -0.3280347995772013,
+      "missing_mark_minutes": 0,
+      "exposure": 0.9999981000151998
+    },
+    "15": {
+      "roundtrips": 1,
+      "gross_expectation_bps": 46484.99879022502,
+      "net_expectation_bps": 46315.67088510163,
+      "win_rate": 1.0,
+      "mean_win_bps": 46315.67088510163,
+      "mean_loss_bps": null,
+      "profit_factor": null,
+      "break_even_one_way_bps": 5792.409769078811,
+      "net_total_return": 4.631567088510163,
+      "exit_equity_drawdown": 0.0,
+      "marked_drawdown": -0.3280347995772013,
+      "missing_mark_minutes": 0,
+      "exposure": 0.9999981000151998
+    },
+    "35": {
+      "roundtrips": 1,
+      "gross_expectation_bps": 46484.99879022502,
+      "net_expectation_bps": 46090.29573992863,
+      "win_rate": 1.0,
+      "mean_win_bps": 46090.29573992863,
+      "mean_loss_bps": null,
+      "profit_factor": null,
+      "break_even_one_way_bps": 5792.409769078811,
+      "net_total_return": 4.6090295739928635,
+      "exit_equity_drawdown": 0.0,
+      "marked_drawdown": -0.3280347995772013,
+      "missing_mark_minutes": 0,
+      "exposure": 0.9999981000151998
+    },
+    "65": {
+      "roundtrips": 1,
+      "gross_expectation_bps": 46484.99879022502,
+      "net_expectation_bps": 45753.080297150984,
+      "win_rate": 1.0,
+      "mean_win_bps": 45753.080297150984,
+      "mean_loss_bps": null,
+      "profit_factor": null,
+      "break_even_one_way_bps": 5792.409769078811,
+      "net_total_return": 4.5753080297150985,
+      "exit_equity_drawdown": 0.0,
+      "marked_drawdown": -0.3280347995772014,
+      "missing_mark_minutes": 0,
+      "exposure": 0.9999981000151998
+    }
+  },
+  "cash_context": {
+    "net_total_return": 0,
+    "interest": 0,
+    "exposure": 0
+  },
+  "uncertainty": {
+    "weeks": 105,
+    "draws": 3000,
+    "seed": 971,
+    "unit": "whole chronological 7-day UTC blocks, last partial block included; descriptive 95% percentile, not IID trades or forward guarantee",
+    "primary_net_mean_bps_interval": [
+      -57.503300017448815,
+      -22.09207687073916
+    ],
+    "paired_reversal_minus_random_net_mean_bps_interval": [
+      -0.9076247941000668,
+      41.59477407140523
+    ],
+    "finite_primary_draws": 3000,
+    "finite_diff_draws": 3000
+  },
+  "gate": {
+    "data_gate": true,
+    "paper_candidate_gate": false,
+    "interpretation": "not validated: do not advance or parameter-mine on this holdout"
+  }
+}
