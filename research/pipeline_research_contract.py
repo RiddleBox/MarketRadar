@@ -3,6 +3,11 @@
 Input: a frozen research.pit snapshot and explicit JSON produced elsewhere.
 Output: research candidates, not MarketSignal, trade signals or orders.
 Evidence citation checks establish availability, not causal correctness.
+V2: validates an ordered simple path (not a graph), strict exact node IDs.
+READY means shape + PIT membership only, not independent causal support.
+For prospective research, freeze the forecast and its actual issuance timestamp
+before observing a separately sourced operational outcome. as_of is the evidence
+cutoff, NOT proof of issuance. Never infer outcome or timing from a later price move.
 """
 from dataclasses import dataclass, replace
 from datetime import datetime
@@ -37,6 +42,8 @@ class Candidate:
     data_version: str
     snapshot_digest: str
     prior: float
+    chain_structure: str  # ordered_simple_path
+    causal_support: str  # unreviewed (no semantic verification here)
     posterior: float | None = None
     calibration_ref: str | None = None
     calibration_known_at: datetime | None = None
@@ -65,6 +72,27 @@ def _hop(row):
                probability(row["confidence"]), text(row["reasoning"]), tuple(sorted(refs)))
 
 
+def _require_ordered_simple_path(chain):
+    """Exact node IDs, ordered list. No auto-reordering, branching or cycles.
+
+    Semantic entity resolution and graph-wide inference require a different
+    contract; this deliberately narrow check cannot prove that a relation holds.
+    """
+    if not chain:
+        raise ValueError("missing causal chain")
+    seen = {chain[0].cause}
+    tail = chain[0].cause
+    for hop in chain:
+        if hop.cause != hop.cause.strip() or hop.effect != hop.effect.strip():
+            raise ValueError("node IDs must be canonical exact strings")
+        if hop.cause != tail:
+            raise ValueError("disconnected or misordered causal path")
+        if hop.effect in seen:
+            raise ValueError("cycle or self-loop in causal path")
+        seen.add(hop.effect)
+        tail = hop.effect
+
+
 def _convert(snapshot, row):
     if "posterior" in row:
         raise ValueError("posterior requires separate calibration provenance")
@@ -74,6 +102,7 @@ def _convert(snapshot, row):
     hop_keys = {(h.cause, h.effect, h.relation, h.refs) for h in chain}
     if len(hop_keys) != len(chain):
         raise ValueError("duplicate causal hop")
+    _require_ordered_simple_path(chain)
     if not snapshot.covers(h.refs for h in chain):
         raise ValueError("missing or unavailable causal-chain evidence")
     # Deduplicate repeated citations. A causal graph is NOT validated by this check.
@@ -86,7 +115,8 @@ def _convert(snapshot, row):
              if all(h.confidence > 0 for h in chain) else 0.0)
     return Candidate(lineage_id, instrument, text(row["description"]), direction,
                      chain, evidence, snapshot.as_of, max(r.first_seen_at for r in evidence),
-                     snapshot.data_version, snapshot.digest, prior)
+                     snapshot.data_version, snapshot.digest, prior,
+                     chain_structure="ordered_simple_path", causal_support="unreviewed")
 
 
 def _unique_fields(pairs):
