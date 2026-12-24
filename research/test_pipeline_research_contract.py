@@ -112,5 +112,43 @@ class CandidateContractTests(unittest.TestCase):
         self.assertEqual(self.evaluate([row]).status, "failed")
 
 
+    def _path(self, pairs):
+        row = self.row()
+        first = row["chain"][0]
+        row["chain"] = [dict(first, cause=cause, effect=effect) for cause, effect in pairs]
+        return row
+
+    def test_matched_connected_and_disconnected_same_evidence(self):
+        connected = self._path([("A", "B"), ("B", "C")])
+        disconnected = self._path([("A", "B"), ("X", "C")])
+        accepted = self.evaluate([connected])
+        rejected = self.evaluate([disconnected])
+        self.assertEqual(accepted.status, "ready")
+        self.assertEqual(rejected.status, "failed")
+        self.assertIn("disconnected", rejected.reason)
+        self.assertEqual(accepted.candidates[0].chain_structure, "ordered_simple_path")
+        self.assertEqual(accepted.candidates[0].causal_support, "unreviewed")
+        self.assertEqual(accepted.candidates[0].evidence, (self.src,))
+
+    def test_reordered_hops_not_auto_repaired(self):
+        result = self.evaluate([self._path([("B", "C"), ("A", "B")])])
+        self.assertEqual(result.status, "failed")
+        self.assertIn("misordered", result.reason)
+
+    def test_cycle_rejected(self):
+        result = self.evaluate([self._path([("A", "B"), ("B", "A")])])
+        self.assertEqual(result.status, "failed")
+        self.assertIn("cycle", result.reason)
+
+    def test_self_loop_rejected(self):
+        result = self.evaluate([self._path([("A", "A")])])
+        self.assertEqual(result.status, "failed")
+        self.assertIn("self-loop", result.reason)
+
+    def test_branching_is_not_an_ordered_path(self):
+        result = self.evaluate([self._path([("A", "B"), ("A", "C")])])
+        self.assertEqual(result.status, "failed")
+        self.assertIn("disconnected", result.reason)
+
 if __name__ == "__main__":
     unittest.main()
