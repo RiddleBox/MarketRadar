@@ -1,0 +1,11 @@
+# Dot research branch, phase 1 (2026-12-24)
+This additive branch preserves the original master production pipeline. It is not a live service change or a trading strategy. No paid API, account, market feed, scheduler or orders were used.
+
+## Reproduction
+- `python3 -B -m unittest discover -s tests -p 'test_research_pit.py' -v` — both implementation agent and root independently ran V2, **15 tests, OK**. Covers published/observed availability, future data, same-origin duplicates, later revisions, snapshot digest, every-hop evidence membership, official announcement vs effectiveness, exact normalized instrument/direction, unknown direction, and strictly later executable timestamps. Fixtures are synthetic except calendar dates identified in the audit; result is not market prediction accuracy.
+- `python3 -B -m research.pipeline_contract_probe` — agent and root independently ran against actual master source of the five imported modules and Pydantic; LLM and judge are explicitly fake; old runner, LLM client and JudgmentEngine parsed via AST, not executed. Results: valid synthetic candidate 1, legitimate empty 0, malformed JSON failed, missing field failed; causal chain metadata absent from MarketSignal serialization. This diagnoses, does not repair or start the current production runner.
+- [Audit](../docs/dot_pit_architecture_audit_20261224.md) and [PIT documentation](PIT_REPLAY.md).
+- Four standalone research Skill drafts in `skills/`: trading-school-evidence, market-transmission-bottleneck, market-radar-opportunity-audit, paper-simulation-attribution. Not installed into BEACON or accepted for live use.
+
+## Next gate
+Build a small supervised, frozen point-in-time input set containing historical negative and no-event samples, versioned source/relationship/case evidence and true availability; fix runner contracts in a separately reviewed safe candidate. Keep source/causal link and prior vs posterior, explicit direction and unknown status. Compare direct news-only against multi-hop reasoning; then compare S0/T0, S1/T0, S0/T1, S1/T1 with costs. Known anecdotes only calibrate; distinguish historical replay from truly forward, pre-registered paper observations. No claim of statistical edge, current market opportunity, or actual profitability.
