@@ -1,0 +1,61 @@
+{
+  "status": "COMPLETE_VERIFIED_REAL_WEEK2",
+  "fixed_publisher_dates": [
+    "2026-12-24",
+    "2026-12-30"
+  ],
+  "actual_first_seen_utc": "2026-12-31T11:22:13.880909Z",
+  "collector_finished_utc": "2026-12-31T11:22:22.924027Z",
+  "source": "https://api.fda.gov/download.json",
+  "materialization_dependencies": {
+    "prior_initial": "libfile_fde3_f-e62c1d2e4fd08191b6af263af806d449_7201f7cf45188191913e729f00b61630",
+    "prior_v02": "libfile_fde3_f-7f876333eacc8191a0634dcf3f0489c1_7201f7cf45188191913e729f00b61630",
+    "prior_full_ledger_sha256": "c73f87f4bc5a035764cc02ec2d06c8666e71b2c487db0fa5aea5b5ea0413124e"
+  },
+  "raw": {
+    "manifest_before_and_after_sha256": "24620c5497fec1b338e19236130e4922cdc2ee9e38199be1ecf710822d35719f",
+    "part01_sha256": "5165a2cab9beb39f7a26722d988b9511dd935e28eadc767f240ee7972020de01",
+    "parts": 1,
+    "rows": 1615
+  },
+  "registry": {
+    "window_rows": 8,
+    "window_families": 2,
+    "late_material_transitions": 78,
+    "late_families": 26,
+    "reverified_or_metadata_only": 388,
+    "present": 1589,
+    "retained": 1591,
+    "conflicts": 25,
+    "disappeared_unknown": 2,
+    "targeted_families": 1,
+    "arms": {
+      "A": "ABSTAIN",
+      "B": "ABSTAIN"
+    },
+    "predictions": 0,
+    "evaluable_pairs": 0,
+    "horizon_end_utc": null,
+    "accuracy": null
+  },
+  "next_baseline_file": "ledger-20261231.json",
+  "next_baseline_sha256": "8897440dc2acecb235b1c74ab73e82c1db0a9a3df8031c9013d82e75acf5c9e1",
+  "common_packet_sha256": "74cefcbb5c2eec040b772ab49e217fb5f09b418dcf3872efd7eed17534907a7d",
+  "artifacts": [
+    {
+      "file_name": "MarketRadar-FDA-Week2-20261231-final.zip",
+      "library_file_id": "libfile_fde3_f-f9723cf53a2c8191a55fd9eebba0dafc_7201f7cf45188191913e729f00b61630",
+      "bytes": 1438098,
+      "sha256": "a149a651b824de751fc45b9b1424fa7b5424c7aec93d04f05a6d7a5799e4a4ce",
+      "file_id": "file_0000000029189212a88074e4366367b7"
+    },
+    {
+      "file_name": "FDA-Week2-20261231-report-final.md",
+      "library_file_id": "libfile_fde3_f-725728c1381c8191937372ff5a7c5260_7201f7cf45188191913e729f00b61630",
+      "bytes": 6149,
+      "sha256": "4f9dbb988f408b4089d3624f6da851aefc7311b802c22c4846b5d6c06b2a6111",
+      "file_id": "file_00000000263492129b8aa321ce8ac2c5"
+    }
+  ],
+  "git": "Private branch dot-pit-research-20261224; no mutations by this collector. Parent to file a distinct week2 index; raw files stay in private Library."
+}
